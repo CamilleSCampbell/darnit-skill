@@ -1,6 +1,6 @@
 {
   "name": "darnit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Gets it wrong first, so you have to think. Then you get the real answer.",
   "author": { "name": "Camille Campbell", "url": "https://darnit.ai" },
   "license": "MIT",
