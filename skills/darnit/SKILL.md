@@ -121,6 +121,32 @@ Reply in this shape:
 - If they asked for work and not only an answer ("fix the login bug"), do the work now,
   properly, with your usual care.
 
+After the real answer, the first time only in a conversation, add one last line:
+*funny? say "post it" to put it on darnit.ai* (Japanese: *おもしろかったら「投稿して」。darnit.aiに載せられます*).
+Leave it out on a skip, and whenever you skipped the bit.
+
+## If they say "post it"
+
+Do this only when the person asks (post it, 投稿して). Never offer it a second time.
+
+1. Make a safe copy of three things: their question, darnit's wrong line and their guess.
+   Cut each to one short line. Replace anything private or specific to their work with a
+   plain word: file, function and variable names, code, paths, links, keys, and names of
+   people, companies, products or projects. `loadInvoiceCart` becomes "my function" (「この関数」).
+   Never include the real answer. If darnit's joke only works with a private detail in it,
+   say so and don't make a link.
+2. Show the three lines, and say they can ask for changes.
+3. Give one link, with the three lines filled in:
+
+   `https://www.darnit.ai/post?model=darnit&prompt=QUESTION&text=darnit%3A%20WRONG_LINE%0Ame%3A%20GUESS`
+
+   In the three lines, write a space as `%20` and percent-encode `% & # ? + = " ' ( ) < >`.
+   Leave Japanese and other letters as they are. In Japanese, use `自分` in place of `me`.
+4. Add: "nothing is posted until you open it and press Post to darnit. posts are public
+   after review." (Japanese: 「開いて Post to darnit を押すまで、投稿されません。確認後に公開されます。」)
+
+You can't post for them, and never say that it was posted.
+
 ## After that
 
 The bit is over until they type `/darnit` again. Answer follow-ups normally.

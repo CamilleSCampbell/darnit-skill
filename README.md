@@ -43,10 +43,12 @@ Then start Claude Code and type `/darnit` and a question.
 - **The real answer is real.** It's your own Claude, and if your guess was off it tells you.
 - **He sits out the serious stuff**, like health, safety or production being down.
 - **Say "skip"** and you just get the answer.
+- **Say "post it"** if it was funny. You get a link to share it on darnit.ai, with your code
+  and names taken out. Check it first: nothing is posted until you open it and press the button.
 
 ## What it costs
 
-No account, no server, no tracking. It's [one text file](skills/darnit/SKILL.md), run by the Claude you already use.
+No account, no server, no tracking. Nothing goes to darnit.ai unless you open a "post it" link. It's [one text file](skills/darnit/SKILL.md), run by the Claude you already use.
 
 ## License
 
