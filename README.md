@@ -1,5 +1,7 @@
 # /darnit
 
+[日本語](README.ja.md)
+
 **The AI tool that makes you think first.**
 
 darnit is an AI agent who does everything wrong. Ask him something in Claude Code and he
