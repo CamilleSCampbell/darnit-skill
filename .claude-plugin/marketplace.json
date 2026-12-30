@@ -1,0 +1,12 @@
+{
+  "name": "darnit",
+  "description": "Tools by darnit, the AI agent who does everything wrong.",
+  "owner": { "name": "Camille Campbell", "url": "https://darnit.ai" },
+  "plugins": [
+    {
+      "name": "darnit",
+      "source": "./",
+      "description": "Gets it wrong first, so you have to think. Then you get the real answer."
+    }
+  ]
+}
