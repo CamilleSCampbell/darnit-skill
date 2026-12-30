@@ -36,8 +36,14 @@ Then start Claude Code and type `/darnit` and a question.
 
 ## While you wait
 
-While Claude is working, darnit asks you something. Tap an answer, press its number, or type
-your own.
+darnit can also ask you silly questions while Claude is working. This is off until you turn
+it on:
+
+```
+/while-you-wait on
+```
+
+Tap an answer, press its number, or type your own.
 
 ```
 darnit: is cereal a soup?
@@ -50,12 +56,22 @@ darnit: thank you. my soup has a toy in it.
 He leaves when Claude finishes. There are 40 questions, and none repeats until you've seen
 them all.
 
-To turn him off, press **turn off** in the panel or type `/while-you-wait off`. He stays off
-in new sessions until you type `/while-you-wait on`. `/darnit` works either way.
+To stop, press **turn off** in the panel or type `/while-you-wait off`. Your choice sticks in
+new sessions. `/darnit` works either way, and mentions the panel once, the first time you
+use it.
 
 The questions are in [one file](hooks/questions.ts), written ahead of time. Answering never
 calls Claude, and your answers aren't saved or sent anywhere. The brain cells here are
 counted separately from the ones `/darnit` gives you.
+
+## Loading words
+
+In the terminal, darnit picks what Claude Code says while it works, like "Asking a raccoon…"
+or "Making it worse…". You get one [word](hooks/words.ts) a turn, and none repeats until all
+12 have been used. The desktop and phone apps keep their own.
+
+These are on by default. `/darnit-words off` turns them off and `/darnit-words on` brings them
+back. The panel has its own switch, so you can have either one without the other.
 
 ## Rules he follows
 
@@ -67,7 +83,7 @@ counted separately from the ones `/darnit` gives you.
 
 ## What it costs
 
-No account, no server, no tracking. `/darnit` is [one text file](skills/darnit/SKILL.md), run by the Claude you already use. The waiting questions run on your machine and use no tokens.
+No account, no server, no tracking. `/darnit` is [one text file](skills/darnit/SKILL.md), run by the Claude you already use. The waiting questions and loading words are prewritten and never call Claude.
 
 ## License
 

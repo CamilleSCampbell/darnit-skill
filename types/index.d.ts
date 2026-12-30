@@ -9,6 +9,6 @@ export type Round = {
 
 declare module 'claude-code' {
   interface PluginState {
-    darnit: { round: Shaped<Round>; isOff: boolean }
+    darnit: { round: Shaped<Round>; isPanelOn: boolean; word: string | null }
   }
 }
