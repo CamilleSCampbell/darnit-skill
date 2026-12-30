@@ -34,6 +34,29 @@ claude plugin install darnit@darnit
 
 Then start Claude Code and type `/darnit` and a question.
 
+## While you wait
+
+While Claude is working, darnit asks you something. Tap an answer, press its number, or type
+your own.
+
+```
+darnit: is cereal a soup?
+1: yes  2: no  3: a cold stew  skip  turn off
+
+darnit: thank you. my soup has a toy in it.
+🧠 +1 (yours. total: 1)
+```
+
+He leaves when Claude finishes. There are 40 questions, and none repeats until you've seen
+them all.
+
+To turn him off, press **turn off** in the panel or type `/while-you-wait off`. He stays off
+in new sessions until you type `/while-you-wait on`. `/darnit` works either way.
+
+The questions are in [one file](hooks/questions.ts), written ahead of time. Answering never
+calls Claude, and your answers aren't saved or sent anywhere. The brain cells here are
+counted separately from the ones `/darnit` gives you.
+
 ## Rules he follows
 
 - **You earn a brain cell for trying**, even if you're wrong. You never lose one.
@@ -44,7 +67,7 @@ Then start Claude Code and type `/darnit` and a question.
 
 ## What it costs
 
-No account, no server, no tracking. It's [one text file](skills/darnit/SKILL.md), run by the Claude you already use.
+No account, no server, no tracking. `/darnit` is [one text file](skills/darnit/SKILL.md), run by the Claude you already use. The waiting questions run on your machine and use no tokens.
 
 ## License
 

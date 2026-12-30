@@ -1,9 +1,10 @@
 {
   "name": "darnit",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Gets it wrong first, so you have to think. Then you get the real answer.",
   "author": { "name": "Camille Campbell", "url": "https://darnit.ai" },
   "license": "MIT",
+  "types": "./types/index.d.ts",
   "homepage": "https://darnit.ai",
   "keywords": ["humor", "learning", "thinking", "parody"]
 }
